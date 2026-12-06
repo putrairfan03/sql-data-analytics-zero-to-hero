@@ -1,0 +1,19 @@
+{
+  "name": "sql-book-promo-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render src/index.ts SqlBookPromo ../Zero-to-Hero-SQL-Book-Promo.mp4"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.234",
+    "@remotion/cli": "^4.0.234"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

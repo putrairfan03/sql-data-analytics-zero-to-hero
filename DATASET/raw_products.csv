@@ -1,0 +1,27 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Wireless Noise-Canceling Headphones,Electronics,$149.99,62.00
+P002,  USB-C 7-in-1 Hub  ,Electronics,39.99,14.50
+P003,Mechanical Keyboard RGB,electronics ,89.50,$38.00
+P004,4K Webcam Pro,Elec.,119.00,48.00
+P005,27-inch IPS Monitor,Electronics,USD 299.99,155.00
+P006,Ergonomic Mouse,ELECTRONICS,49.99,18.00
+P007,Standing Desk Converter,Office Furniture,189.00,82.00
+P008,Mesh Ergonomic Chair,Office Furniture,$349.00,160.00
+P009,Monitor Arm Dual Mount,office furniture ,64.99,25.00
+P010,  Desk Lamp LED Adjustable  ,Office,34.50,12.00
+P011,Stainless Steel Tumbler 32oz,Home & Kitchen,24.99,7.50
+P012,Pour-Over Coffee Maker,Home & Kitchen,42.00,$15.00
+P013,Smart Electric Kettle,home & kitchen,59.99,22.00
+P014,Air Purifier Compact,Home and Kitchen,$129.99,54.00
+P015,Laptop Backpack Waterproof,Accessories,54.99,19.00
+P016,Blue Light Blocking Glasses,Accessories,22.00,
+P017,  Cable Management Tray  ,accessories ,29.99,9.00
+P018,Noise Isolating Earbuds,Electronics,59.00,20.00
+P019,Portable SSD 1TB,Electronics,109.99,58.00
+P020,Smart Power Strip WiFi,Elec.,32.99,N/A
+P021,Bamboo Desk Organizer,Office Furniture,27.50,8.50
+P022,Wireless Charging Pad,Electronics,-19.99,6.00
+P023,Premium Desk Mat Leather,Accessories,35.00,11.00
+P024,Mini Espresso Machine,Home & Kitchen,199.00,88.00
+P025,Acoustic Foam Panels 12pk,Office,0.00,16.00
+P002,USB-C 7-in-1 Hub,electronics,$39.99,14.50

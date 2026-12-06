@@ -1,0 +1,77 @@
+customer_id,full_name,email,city,segment,signup_date
+C0045,Layla   Tanaka,layla.tanaka45@example.com,Austin,Consumer,2025-10-22
+C0036,  arjun park ,arjun.park36@example.com,Denver,N/A,
+C0003,Sofia Silva,sofia.silva3@example.com,New York,smb,10/27/2025
+C0064,  chloe chen ,chloe.chen64@example.com,austin,SMB,2024-11-17
+C0048,Ethan Hassan,ethan.hassan48@example.com,,CONSUMER,2025-10-31
+C0063,Tessa Park,tessa.park63@example.com,New York,Consumer,2024-09-24
+C0035,PRIYA BHATIA,priya.bhatia35@example.com,Austin ,consumer,2024-03-18
+C0024,Daniel   Alvarez,daniel.alvarez24@example.com,SF,enterprise,2024-03-21
+C0067,Owen Rodriguez,owen.rodriguez67@example.com,chicago ,Small Business,10-Nov-2025
+C0019,Aisha Brown,AISHA.BROWN19@EXAMPLE.COM,Miami,enterprise,30-Sep-2024
+C0056,Clara Chen,clara.chen56@example.com,san francisco,Enterprise,2025-11-13
+C0051,Zara Smith,,San Francisco ,SMB,2024/09/14
+C0058,Lucas Nguyen,lucas.nguyen58@example.com,San Francisco,enterprise,2024-01-26
+C0009,Mateo Rodriguez,mateo.rodriguez9@example.com,NYC,SMB,04/09/2025
+C0038,  ethan johnson ,ethan.johnson38@example.com,Austin,consumer,2025-04-10
+C0014,Zara Smith,N/A,Austin,enterprise,2025-10-20
+C0021,Amara Nguyen,amara.nguyen21@example.com,NYC,enterprise,01-Nov-2024
+C0069,ROHAN OKAFOR,rohan.okafor69@example.com,Miami,Ent.,24-Nov-2025
+C0034,Victor Tanaka,victor.tanaka34@example.com,NYC,consumer,2024-07-13
+C0029,Rohan Silva,rohan.silva29@example.com,New York,Consumer,2025-10-08
+C0046,  zara rodriguez ,zara.rodriguez46@example.com,boston,N/A,2024-04-12
+C0047,Sofia   Santos,sofia.santos47@example.com,CHICAGO,enterprise,2024-09-07
+C0034,Victor Tanaka,victor.tanaka34@example.com,NYC,consumer,2024-07-13
+C0004,Owen Silva,owen.silva4@example.com,San Francisco ,Enterprise,07-Jan-2024
+C0008,Julian Mensah,julian.mensah8@example.com,Atlanta,Consumer,2025-11-08
+C0018,Hana Johnson,hana.johnson18@example.com,Austin ,SMB,2025/07/20
+C0055,Tessa Mensah,tessa.mensah55@example.com,New York ,SMB,2024-02-12
+C0033,  nadia davis ,nadia.davis33@example.com,Denver,N/A,2024-04-10
+C0017,ARJUN KIM,arjun.kim17@example.com,San Francisco,Enterprise,03/08/2025
+C0023,Leo Santos,,boston,CONSUMER,2024-01-20
+C0039,Layla Davis,layla.davis39@example.com,seattle,Small Business,2025-05-13
+C0012,Leo Lee,leo.lee12@example.com,,Enterprise,2024-02-27
+C0071,Mei Kim,mei.kim1@example.com,NYC,Consumer,2025-06-15
+C0070,Ethan Garcia,ethan.garcia70@example.com,Austin,SMB,2024-01-01
+C0007,Rohan Kim,,Austin,Consumer,27-Oct-2024
+C0001,  mei kim ,mei.kim1@example.com,San Francisco ,consumer,22-May-2024
+C0062,Zara Kowalski,zara.kowalski62@example.com,San Francisco ,SMB,2025-06-05
+C0050,Clara Kim,clara.kim50@example.com,New York ,consumer,2025-09-11
+C0026,Rohan   Nguyen,rohan.nguyen26@example.com,boston,SMB,2024/08/04
+C0032,HENRY BHATIA,henry.bhatia32@example.com,NYC,Small Business,2024-12-28
+C0025,Caleb Rodriguez,caleb.rodriguez25@example.com,seattle,Enterprise,05/11/2024
+C0054,  owen park ,owen.park54@example.com,NEW YORK,,2024-06-01
+C0065,Elena Kim,elena.kim65@example.com,Boston,Consumer,02/15/2024
+C0041,Liam Chen,liam.chen41@example.com,SEATTLE,Ent.,2025-06-27
+C0072,Daniel Nguyen,daniel.nguyen10@example.com,SF,SMB,07/20/2025
+C0030,Maya Chen,maya.chen30@example.com,NEW YORK,SMB,10/12/2024
+C0005,Ethan Wilson,ETHAN.WILSON5@EXAMPLE.COM,San Francisco ,Consumer,2024-12-10
+C0040,Mateo Smith,mateo.smith40@example.com,Boston,Enterprise,03-Mar-2024
+C0031,SOFIA PARK,unknown,Boston,smb,05-Sep-2024
+C0059,Leo Tanaka,leo.tanaka59@example.com,austin,Enterprise,2024-09-11
+C0003,Sofia Silva,sofia.silva3@example.com,New York,smb,10/27/2025
+C0002,Samuel Davis,samuel.davis2@example.com,NEW YORK,smb,2024-02-02
+C0010,Daniel Nguyen,daniel.nguyen10@example.com,san francisco,Small Business,11/30/2025
+C0013,Liam Tanaka,liam.tanaka13@example.com,NEW YORK,Consumer,2025/08/03
+C0052,  arjun chen ,arjun.chen52@example.com,austin,Enterprise,2024-02-15
+C0015,Chloe   Okafor,chloe.okafor15@example.com,seattle,SMB,2025-08-21
+C0020,Zara   Kim,zara.kim20@example.com,San Francisco,SMB,
+C0044,Maya Bhatia,maya.bhatia44@example.com,Boston,SMB,2024-09-24
+C0016,Grace Johnson,grace.johnson16@example.com,New York ,SMB,03-Apr-2024
+C0049,Samuel   Park,samuel.park49@example.com,Miami,Consumer,2024-05-17
+C0068,Victor Alvarez,victor.alvarez68@example.com,Miami,SMB,02/16/2025
+C0053,Amara Okafor,amara.okafor53@example.com,San Francisco ,Consumer,03/28/2025
+C0006,Hana Kim,hana.kim6@example.com,CHICAGO,smb,02/14/2024
+C0043,Hana Kim,hana.kim43@example.com,Boston,consumer,2025-08-31
+C0037,LEO SILVA,leo.silva37@example.com,Seattle,SMB,2025/02/14
+C0011,JULIAN LEE,julian.lee11@example.com,SF,Consumer,2025-01-23
+C0022,ELENA GARCIA,elena.garcia22@example.com,CHICAGO,Enterprise,
+C0061,Leo Hassan,leo.hassan61@example.com,SF,Consumer,2025-11-06
+C0066,Aisha Santos,aisha.santos66@example.com,seattle,Enterprise,2025-11-17
+C0028,Nadia Santos,nadia.santos28@example.com,SF,Consumer,2024-12-12
+C0016,Grace Johnson,grace.johnson16@example.com,New York ,SMB,03-Apr-2024
+C0057,Amara Park,amara.park57@example.com,austin,,2024/06/07
+C0060,  henry wilson ,henry.wilson60@example.com,new york,enterprise,2024-08-15
+C0042,Elena Rodriguez,N/A,NEW YORK,smb,2025/11/22
+C0056,Clara Chen,clara.chen56@example.com,san francisco,Enterprise,2025-11-13
+C0027,Amara Davis,amara.davis27@example.com,Atlanta,CONSUMER,11/18/2025

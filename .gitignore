@@ -1,0 +1,13 @@
+# Node / Remotion dependencies & temp files
+book-promo-video/node_modules/
+book-promo-video/out/
+*.remotion-in-progress
+Zero-to-Hero-SQL-Book-Promo.mp4
+Zero-to-Hero-SQL-Book-Promo-audio.mp4
+author-avatar.jpeg.jpeg
+
+# Local SQLite database & OS files
+*.db
+*.db-journal
+.DS_Store
+Thumbs.db
